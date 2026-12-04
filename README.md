@@ -2,9 +2,13 @@
 
 Juego interactivo para ordenar correctamente los 11 pasos de la higiene de manos.
 
+## Jugar en línea
+
+[Iniciar el juego](https://itzelzavaleta20-coder.github.io/Lavado-de-manos/)
+
 ## Cómo jugar
 
-Abre `index.html` en un navegador. Arrastra las imágenes a las casillas o selecciona una imagen y luego la casilla correspondiente. Cuando termines, pulsa **Comprobar respuestas** para ver tu resultado y revisar cada paso.
+Arrastra las imágenes a las casillas o selecciona una imagen y luego la casilla correspondiente. Cuando termines, pulsa **Comprobar respuestas** para ver tu resultado y revisar cada paso.
 
 ## Archivos
 
